@@ -61,7 +61,7 @@
 Papadopoulos, A., & Katsafados, P. (2009). Verification of operational weather forecasts from the POSEIDON system across the Eastern Mediterranean. Natural Hazards and Earth System Science, 9(4), 1299-1306.
 
 
-**Τα αποτελέσματα της αξιολόγησης για τους θερινούς μήνες του 2015 είναι διαθέσιμα στο Issue 2: [Αξιολόγηση της εποχιακής πρόγνωσης καιρού για το καλοκαίρι 2015](https://github.com/ellak-monades-aristeias/Meteoclima-Seasonal-Forecast/issues/2)**
+**Τα αποτελέσματα της αξιολόγησης για τους θερινούς μήνες του 2015 για μία περιοχή παγκόσμιας κάλυψης με εξαίρεση περιοχές πέρα από τις 70 μοίρες γεωγραφικού πλάτους (λόγω των πολικών ιδιομορφιών που παρουσιάζουν), είναι διαθέσιμα στο Issue 2: [Αξιολόγηση της εποχιακής πρόγνωσης καιρού για το καλοκαίρι 2015](https://github.com/ellak-monades-aristeias/Meteoclima-Seasonal-Forecast/issues/2)**
 
 
 
